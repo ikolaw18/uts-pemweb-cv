@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<!--
+  ============================================================
+  IDENTITAS SAYA
+  Nama         : Rizko Ajie Pratama
+  NIM          : 250401010302
+  Kelas        : IF205
+  Mata Kuliah  : Pemrograman Web I
+  Tugas        : UTS Project-Based - Curriculum Vitae
+  ============================================================
+-->
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>CV — Rizko Ajie Pratama</title>
+  <meta name="description" content="Curriculum Vitae Rizko Ajie Pratama — ICT Operation Section Head & Mahasiswa Informatika UNSIA." />
+  <meta name="author" content="Rizko Ajie Pratama" />
+  <meta name="theme-color" content="#1a1a1b" />
+
+  <!-- Favicon: monogram pribadi RAP -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg" />
+
+  <!-- Font: Space Grotesk (judul) + Inter (isi) + JetBrains Mono (label) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+  <!-- Lapisan tekstur grain + gradien latar -->
+  <div class="grain" aria-hidden="true"></div>
+
+  <!-- ===================== NAVBAR ===================== -->
+  <header class="nav" id="atas">
+    <a href="#atas" class="brand">RAP<span>.</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">menu</button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#tentang">Tentang</a>
+      <a href="#pendidikan">Pendidikan</a>
+      <a href="#keahlian">Keahlian</a>
+      <a href="#galeri">Galeri</a>
+      <a href="#kontak">Kontak</a>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-text">
+      <p class="eyebrow">Curriculum Vitae</p>
+      <!-- Heading utama -->
+      <h1>Rizko Ajie<br />Pratama</h1>
+      <p class="role">ICT Operation Section Head <span class="dot"></span> Mahasiswa Informatika</p>
+      <p class="tagline">
+        Menjembatani <em>business continuity</em> dan <em>network defense</em>.
+        <mark>7+ tahun</mark> lintas sektor e-commerce dan otomotif.
+      </p>
+      <div class="hero-cta">
+        <a href="#kontak" class="btn btn-primary">Hubungi Saya</a>
+      </div>
+    </div>
+    <div class="hero-photo">
+      <!-- Foto diri -->
+      <img src="assets/1.jpeg" alt="Foto Rizko Ajie Pratama" />
+    </div>
+  </section>
+
+  <!-- ===================== TENTANG ===================== -->
+  <section class="section" id="tentang">
+    <p class="eyebrow">01 — Profil</p>
+    <h2>Tentang Saya</h2>
+
+    <!-- Deskripsi diri -->
+    <p>
+      Saya <strong>Rizko Ajie Pratama</strong>, seorang <u>ICT Operation Section Head</u> yang
+      menekuni keahlian infrastruktur dan keamanan jaringan. Keseharian saya berkutat dengan
+      <abbr title="Network &amp; Security Operations">NetSecOps</abbr> — memastikan layanan tetap
+      hidup, aman, dan terpantau. Saat ini saya juga menempuh studi <em>S1 Informatika</em> di
+      <abbr title="Universitas Siber Asia">UNSIA</abbr> jalur PJJ.
+    </p>
+    <p>
+  Latar belakang saya <em>operasional</em>: jaringan, server, keamanan.
+  <strong>Pemrograman Web I</strong> saya ambil karena ingin bisa membangun sendiri,
+  tidak cuma merawat yang sudah ada. Halaman ini saya tulis pakai <code>HTML</code>
+  dan <code>CSS</code> seadanya. Masih dasar, tapi memang dari situ saya mulai.
+  <small>Pelan-pelan saya tambah.</small>
+</p>
+
+    <blockquote>&ldquo;Uptime is a feature. So is security.&rdquo;</blockquote>
+  </section>
+
+  <!-- ===================== PENDIDIKAN ===================== -->
+  <section class="section" id="pendidikan">
+    <p class="eyebrow">02 — Latar Belakang</p>
+    <h2>Riwayat Pendidikan</h2>
+
+    <!-- Tabel riwayat pendidikan -->
+    <div class="card table-wrap">
+      <table>
+        <thead>
+          <tr><th>Jenjang</th><th>Institusi</th><th>Tahun</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>SMKS</td><td>Gita Kirtti 2</td><td>2013 – 2015</td><td>Lulus</td></tr>
+          <tr><td>S1 Informatika</td><td>Universitas Siber Asia</td><td>2026 – sekarang</td><td><strong>Sedang berjalan</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- ===================== KEAHLIAN ===================== -->
+  <section class="section" id="keahlian">
+    <p class="eyebrow">03 — Kompetensi</p>
+    <h2>Keahlian &amp; Tools</h2>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Tingkat Penguasaan</h3>
+        <!-- Tabel tingkat penguasaan -->
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Bidang</th><th>Tingkat</th></tr></thead>
+            <tbody>
+              <tr><td>Network &amp; Security</td><td>Mahir</td></tr>
+              <tr><td>System / M365 Admin</td><td>Mahir</td></tr>
+              <tr><td>HTML &amp; CSS</td><td>Dasar – Menengah</td></tr>
+              <tr><td>JavaScript</td><td>Dasar</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Stack &amp; Tools</h3>
+        <!-- Daftar stack & tools -->
+        <ul class="chips">
+          <li>Mikrotik</li><li>Sophos</li><li>Bitdefender</li>
+          <li>Microsoft 365</li><li>Ruijie</li><li>HTML</li><li>CSS</li><li>Git</li>
+        </ul>
+        <h3 style="margin-top:1.4rem">Bahasa</h3>
+        <ul class="plain">
+          <li>Bahasa Indonesia — <em>Aktif</em></li>
+          <li>Bahasa Inggris — <em>Menengah</em></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== PENGALAMAN ===================== -->
+  <section class="section" id="pengalaman">
+    <p class="eyebrow">04 — Perjalanan</p>
+    <h2>Pengalaman</h2>
+
+    <!-- Daftar pengalaman kerja -->
+    <ol class="timeline">
+      <li>
+        <span class="t-role">ICT Operation Section Head</span>
+        <span class="t-meta">PT Autopedia Sukses Lestari Tbk — 2022 s/d sekarang</span>
+        <small>Automotive · Triputra Group</small>
+      </li>
+      <li>
+        <span class="t-role">IT Operations Section Head</span>
+        <span class="t-meta">PT JBA Indonesia — 2020 s/d 2022</span>
+        <small>Automotive Auction · Balai Lelang Serasi</small>
+      </li>
+      <li>
+        <span class="t-role">ICT Infrastructure SPV</span>
+        <span class="t-meta">Ralali.com — Jun 2018 s/d Mei 2020</span>
+        <small>E-commerce · B2B Marketplace</small>
+      </li>
+      <li>
+        <span class="t-role">SPV ICT Infrastructure</span>
+        <span class="t-meta">Hargadunia.com — Feb 2017 s/d Mei 2018</span>
+        <small>E-commerce</small>
+      </li>
+    </ol>
+  </section>
+
+  <!-- ===================== GALERI ===================== -->
+  <section class="section" id="galeri">
+    <p class="eyebrow">05 — Dokumentasi</p>
+    <h2>Galeri</h2>
+
+    <div class="gallery">
+      <!-- Foto dokumentasi 1 -->
+      <figure class="card"><img src="assets/2.jpeg" alt="Sesi online membawakan materi security awareness" loading="lazy" /><figcaption>Bawain materi "Smart Tech, Dark Threats" secara online</figcaption></figure>
+      <!-- Foto dokumentasi 2 -->
+      <figure class="card"><img src="assets/3.jpeg" alt="Menghadiri acara National Cybersecurity Connect 2025" loading="lazy" /><figcaption>National Cybersecurity Connect 2025, Bidakara Jakarta</figcaption></figure>
+      <!-- Foto dokumentasi 3 -->
+      <figure class="card"><img src="assets/4.jpeg" alt="Foto bersama tim saat workshop manajemen risiko" loading="lazy" /><figcaption>Risk Workshop bareng tim di kantor</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ===================== KONTAK ===================== -->
+  <section class="section" id="kontak">
+    <p class="eyebrow">06 — Kontak</p>
+    <h2>Mari Terhubung</h2>
+
+    <!-- Tautan kontak & sosial -->
+    <div class="contact">
+      <a href="mailto:rizkopratama18@gmail.com" class="card contact-item"><span class="k">Email</span>rizkopratama18@gmail.com</a>
+      <a href="https://github.com/ikolaw18" target="_blank" rel="noopener" class="card contact-item"><span class="k">GitHub</span>github.com/ikolaw18</a>
+      <a href="https://www.linkedin.com/in/rizkoajiepratama/" target="_blank" rel="noopener" class="card contact-item"><span class="k">LinkedIn</span>linkedin.com/in/rizkoajiepratama</a>
+      <a href="https://rizkopratama.com" target="_blank" rel="noopener" class="card contact-item"><span class="k">Website</span>rizkopratama.com</a>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="footer">
+    <p>&copy; <span id="tahun"></span> Rizko Ajie Pratama — UTS Pemrograman Web I (IF205)</p>
+  </footer>
+
+  <!-- ===================== LIGHTBOX ===================== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Tutup">&times;</button>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="" />
+    <p class="lightbox-cap" id="lightboxCap"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
